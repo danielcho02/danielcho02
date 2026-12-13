@@ -28,7 +28,7 @@ GHSA-qgfr-2pv9-8cxq   iowow       invalid free              (reporter)
 
 kirin@pwnlab:~$ interests
 
-binary exploitation · reverse engineering · vuln research
+binary exploitation · reverse engineering · vuln research · hardware security · Android (ARM)
 
 kirin@pwnlab:~$ _
 ```
