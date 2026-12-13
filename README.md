@@ -7,7 +7,7 @@ kirin@pwnlab:~$ whoami
 school     Kyung Hee University, CSE             (2022.03 ~)
 now        Pwnlab @ KHU — undergraduate intern   (2026.08 ~)
            HacKHU — president                    (2026.09 ~)
-           KISA WhiteHat School, 4th (completed)
+           KISA WhiteHat School, 4th             (2026.06 ~ 2026.12)
 
 kirin@pwnlab:~$ stack
 
@@ -18,9 +18,8 @@ systems    Linux · Docker · Windows
 
 kirin@pwnlab:~$ cat ~/awards
 
-2026  HITCON CTF 2026 Final    4th            Korea Hacking Club Alliance
-2026  AI Bootcamp Innovation Challenger 2026 (Elice)
-      Minister of Education Award (교육부 장관상)   CheshireCat
+2026  HITCON CTF 2026 Final                  4th   Korea Hacking Club Alliance
+2026  AI Bootcamp Innovation Challenger 2026  1st   Minister of Education Award · CheshireCat
 
 kirin@pwnlab:~$ cve
 
