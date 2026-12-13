@@ -13,8 +13,9 @@ kirin@pwnlab:~$ stack
 
 languages  C · C++ · Python
 analysis   pwntools · GDB · pwndbg
-           IDA · WinDbg
-systems    Linux · Docker · Windows
+           IDA · WinDbg · adb
+           Android Studio
+systems    Linux · Docker · Windows · ARM
 
 kirin@pwnlab:~$ cat ~/awards
 
