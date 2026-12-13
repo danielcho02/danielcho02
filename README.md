@@ -18,7 +18,7 @@ systems    Linux · Docker · Windows
 
 kirin@pwnlab:~$ cat ~/awards
 
-2026  HITCON CTF 2026 Final                  4th   Korea Hacking Club Alliance
+2026  HITCON CTF 2026 Final                   4th   Korea Hacking Club Alliance
 2026  AI Bootcamp Innovation Challenger 2026  1st   CheshireCat
                                                     Minister of Education Award
 
