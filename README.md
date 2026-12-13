@@ -19,11 +19,13 @@ systems    Linux · Docker · Windows
 kirin@pwnlab:~$ cat ~/awards
 
 2026  HITCON CTF 2026 Final                  4th   Korea Hacking Club Alliance
-2026  AI Bootcamp Innovation Challenger 2026  1st   Minister of Education Award · CheshireCat
+2026  AI Bootcamp Innovation Challenger 2026  1st   CheshireCat
+                                                    Minister of Education Award
 
 kirin@pwnlab:~$ cve
 
-CVE-2026-110658  sofia-sip   heap out-of-bounds read   (finder)
+CVE-2026-110658       sofia-sip   heap out-of-bounds read   (finder)
+GHSA-qgfr-2pv9-8cxq   iowow       invalid free              (reporter)
 
 kirin@pwnlab:~$ interests
 
